@@ -1,0 +1,13 @@
+# Ignore the dataset
+datasets/train.csv
+
+# Ignore large model files
+doc2vec_model.model.syn1neg.npy
+doc2vec_model.model.wv.vectors.npy
+
+# Optionally ignore all .npy files
+*.npy
+datasets/train.csv
+doc2vec_model.model.syn1neg.npy
+doc2vec_model.model.wv.vectors.npy
+*.npy
